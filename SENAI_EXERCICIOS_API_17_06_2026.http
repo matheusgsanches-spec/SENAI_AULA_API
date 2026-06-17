@@ -1,0 +1,6 @@
+@SENAI_EXERCICIOS_API_17_06_2026_HostAddress = http://localhost:5264
+
+GET {{SENAI_EXERCICIOS_API_17_06_2026_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
